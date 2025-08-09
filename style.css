@@ -1,0 +1,36 @@
+body {
+  background-color: white;
+  color: black;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 50px;
+  transition: 0.3s;
+}
+
+.dark-mode {
+  background-color: #111;
+  color: #f1f1f1;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #ddd;
+  color: black;
+}
+button:active {
+  background-color: #ccc;
+  color: black;
+}
+button.dark-mode {
+  background-color: #555;
+  color: white;
+}
+button.dark-mode:hover {
+  background-color: #666;
+}
+
